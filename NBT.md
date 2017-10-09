@@ -44,7 +44,7 @@ END, BYTE, SHORT, INT, LONG, FLOAT, DOUBLE, BYTEARRAY, STRING, LIST, COMPOUND, I
 ### STRING
 * Object
   * "type" : "STRING"
-  * "value" : int
+  * "value" : string
 
 ### LIST
 * Object
