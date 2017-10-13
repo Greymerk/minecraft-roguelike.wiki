@@ -2,18 +2,8 @@
 
 This is the wiki documentation for Roguelike Dungeons.
 
-# Dungeon Customization
-
-The following is an outline to help understand the structure of dungeon settings. It's best to approach the documentation from the top down.
-
-* [Dungeon](https://github.com/Greymerk/minecraft-roguelike/wiki/Dungeon-Settings)
-  * [Tower](https://github.com/Greymerk/minecraft-roguelike/wiki/Tower-Settings)
-  * [Loot](https://github.com/Greymerk/minecraft-roguelike/wiki/Loot-Customisation)
-  * [Level](https://github.com/Greymerk/minecraft-roguelike/wiki/Level-Settings)
-    * [Theme](https://github.com/Greymerk/minecraft-roguelike/wiki/Themes)
-      * [BlockSet](https://github.com/Greymerk/minecraft-roguelike/wiki/BlockSets)
-        * [BlockFactory](https://github.com/Greymerk/minecraft-roguelike/wiki/BlockFactory)
-    * [Spawner](https://github.com/Greymerk/minecraft-roguelike/wiki/Spawner-Settings)
+# Upcoming settings changes
+After 1.7.3 the settings system will undergo structural changes. The documentation is undergoing updates in preparation for these changes.
  
 # External resources
 * http://json.org/ Json Reference
