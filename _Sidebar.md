@@ -1,16 +1,16 @@
 [Home](https://github.com/Greymerk/minecraft-roguelike/wiki)
 
 **Dungeon Settings**
-* Tower 
-* Layout
-* Themes
-** Blocks
-* Loot
-** Items
-* Main Rooms
-* Secret Rooms
-* Segments
-* Spawners
+*Tower 
+*Layout
+*Themes
+**Blocks
+*Loot
+**Items
+*Main Rooms
+*Secret Rooms
+*Segments
+*Spawners
 
 **Config**
 
