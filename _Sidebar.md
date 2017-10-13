@@ -10,7 +10,7 @@
 * Segments
 * Spawners
 
-** Misc **
+**Misc**
 * Blocks
 * Items
 
