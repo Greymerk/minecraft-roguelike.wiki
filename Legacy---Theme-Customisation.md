@@ -1,6 +1,6 @@
 # Dungeon Themes
 
-**The information on this page is long out of date, but kept for legacy reasons**
+**The information on this page only applies to mc1.6 versions of the mod**
 
 ## Configuration general structure
 
