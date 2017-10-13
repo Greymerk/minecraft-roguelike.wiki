@@ -4,15 +4,18 @@
 * Tower 
 * Layout
 * Themes
-    ** Blocks
+    * BlockSets
+    * Blocks
 * Loot
-    ** Items
-* Main Rooms
-* Secret Rooms
+    * Items
+* Rooms
+    * Main Rooms
+    * Secret Rooms
 * Segments
 * Spawners
 
 **Config**
+**Commands**
 
 **Legacy Settings**
 * [level settings](https://github.com/Greymerk/minecraft-roguelike/wiki/Level-Settings)
