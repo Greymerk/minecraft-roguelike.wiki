@@ -15,6 +15,7 @@
 * Spawners
 
 **Config**
+
 **Commands**
 
 **Legacy Settings**
