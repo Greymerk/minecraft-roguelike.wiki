@@ -1,4 +1,4 @@
-#Roguelike Dungeons Wiki
+# Roguelike Dungeons Wiki
 
 This is the wiki documentation for Roguelike Dungeons.
 
