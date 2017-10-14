@@ -13,7 +13,7 @@
 * Segments
 * Spawners
 
-**Config**
+**[Config](https://github.com/Greymerk/minecraft-roguelike/wiki/Config-File)**
 
 **Commands**
 
