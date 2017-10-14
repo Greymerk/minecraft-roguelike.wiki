@@ -1,16 +1,15 @@
 [Home](https://github.com/Greymerk/minecraft-roguelike/wiki)
 
 **Dungeon Settings**
-* Tower 
+* [Criteria](https://github.com/Greymerk/minecraft-roguelike/wiki/Criteria)
+* [Tower](https://github.com/Greymerk/minecraft-roguelike/wiki/Tower-Settings) 
 * Layout
-* Themes
-    * BlockSets
-    * Blocks
-* Loot
+* [Themes](https://github.com/Greymerk/minecraft-roguelike/wiki/Themes)
+    * [BlockSets](https://github.com/Greymerk/minecraft-roguelike/wiki/BlockSets)
+    * [Blocks](https://github.com/Greymerk/minecraft-roguelike/wiki/BlockFactory)
+* [Loot](https://github.com/Greymerk/minecraft-roguelike/wiki/Loot-Customisation)
     * Items
 * Rooms
-    * Main Rooms
-    * Secret Rooms
 * Segments
 * Spawners
 
