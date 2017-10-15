@@ -1,6 +1,6 @@
 [Home](https://github.com/Greymerk/minecraft-roguelike/wiki)
 
-**Dungeon Settings**
+**[Dungeon Settings](https://github.com/Greymerk/minecraft-roguelike/wiki/Dungeon-Settings)**
 * [Criteria](https://github.com/Greymerk/minecraft-roguelike/wiki/Criteria)
 * [Tower](https://github.com/Greymerk/minecraft-roguelike/wiki/Tower-Settings) 
 * Layout
