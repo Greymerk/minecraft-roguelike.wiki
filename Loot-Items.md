@@ -34,16 +34,21 @@
 
 ### Armour, Weapon, Tool
 
+These are the common equipment pieces which may or may not be enchanted. Quality and enchantment levels are influenced by the specified level. 
+
 * Object
   * type: String - "armour" or "weapon" or "tool"
   * level: Integer - 0-4 
 
 ### Specialty
 
+Specialty items are the named variants of equipment, such as Surplus Pantaloons
+
 * Object
   * type: String - "specialty"
-  * equipment: String - "sword"
-  * 
+  * equipment: String - "sword", "bow", "helm", "chest", "legs", "feet", "pick", "axe", "shovel" 
+  * quality: String - "wood", "stone", "iron", "gold", "diamond"
+  * level: Integer - 0-4
 
 
 
