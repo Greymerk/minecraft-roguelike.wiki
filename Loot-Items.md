@@ -20,7 +20,7 @@ Loot is the value of the ''data'' field in a Weighted Loot object. These values 
   * Type: String - "mixture"
   * Name: String - Mixture name
 
-* Mixtures
+* Mixture Names
   * VILE: Random effects
   * LAUDANUM: Regen, nausia, fatigue, weakness, slowness
   * TEQUILA: Strength, fatigue
