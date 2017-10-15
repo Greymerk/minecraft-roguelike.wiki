@@ -3,7 +3,7 @@
 **[Dungeon Settings](https://github.com/Greymerk/minecraft-roguelike/wiki/Dungeon-Settings)**
 * [Criteria](https://github.com/Greymerk/minecraft-roguelike/wiki/Criteria)
 * [Tower](https://github.com/Greymerk/minecraft-roguelike/wiki/Tower-Settings) 
-* Layout
+* [Layout](https://github.com/Greymerk/minecraft-roguelike/wiki/Layout)
 * [Themes](https://github.com/Greymerk/minecraft-roguelike/wiki/Themes)
     * [BlockSets](https://github.com/Greymerk/minecraft-roguelike/wiki/BlockSets)
     * [Blocks](https://github.com/Greymerk/minecraft-roguelike/wiki/BlockFactory)
