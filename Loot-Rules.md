@@ -11,6 +11,17 @@ Loot rules specify a type of treasure chest and loot to put in it. The loot is r
     * Array - of levels
   * "quantity" : Integer (Number of items to add)
 
+
+## Loot table
+
+* Object
+  * level : Array or Integer
+    * Integer - 0-4
+    * Array - of levels
+  * type : Treasure (if missing, targets all types)
+  * table : String (Resource Location)
+
+
 ## Treasure Types
 
 The following explains what's included in these chest types by default
@@ -29,4 +40,3 @@ The following explains what's included in these chest types by default
 * MUSIC : A record
 * REWARD : Nothing by default. This is included in special reward rooms.
 * EMPTY : Nothing. This chest is excluded from rules that target all chests.
-
