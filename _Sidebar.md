@@ -15,7 +15,7 @@
 
 **[Config](https://github.com/Greymerk/minecraft-roguelike/wiki/Config-File)**
 
-**Commands**
+**[Commands](https://github.com/Greymerk/minecraft-roguelike/wiki/Commands)**
 
 **Legacy Settings**
 * [level settings](https://github.com/Greymerk/minecraft-roguelike/wiki/Level-Settings)
