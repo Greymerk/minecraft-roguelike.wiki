@@ -8,7 +8,7 @@
     * [BlockSets](https://github.com/Greymerk/minecraft-roguelike/wiki/BlockSets)
     * [Blocks](https://github.com/Greymerk/minecraft-roguelike/wiki/BlockFactory)
 * [Loot](https://github.com/Greymerk/minecraft-roguelike/wiki/Loot-Customisation)
-    * Items
+    * [Items](https://github.com/Greymerk/minecraft-roguelike/wiki/Loot-Items)
 * Rooms
 * Segments
 * Spawners
