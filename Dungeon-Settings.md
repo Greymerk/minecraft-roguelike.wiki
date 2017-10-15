@@ -5,11 +5,11 @@ Settings files can be named whatever you like. I tend to either use .txt or .jso
 * "name" : String - required - "[domain:]path" if no domain is specified it is set to "default"
 * "inherit" : Array - a list of other settings by name.
 * "criteria" : Object - see [Criteria](https://github.com/Greymerk/minecraft-roguelike/wiki/Criteria)
-* "exclusive" : Boolean - (default: false) - If this is set to false, then this setting will be applied on top of other settings. If true, it will be selected exclusively with other exclusive settings.
+* "exclusive" : Boolean - (default: false) - If selected, the dungeon will only use these settings
 * "overrides" (currently unimplemented)
 * "tower" : Object - see [Tower](https://github.com/Greymerk/minecraft-roguelike/wiki/Tower-Settings)
 * "loot_rules" : Array - see [Loot](https://github.com/Greymerk/minecraft-roguelike/wiki/Loot-Customisation)
-* "loot_tables" : Array -
+* "loot_tables" : Array - see [Loot#tables](https://github.com/Greymerk/minecraft-roguelike/wiki/Loot-Rules#loot-table)
 * "layouts" : Array - see [layout#layouts](https://github.com/Greymerk/minecraft-roguelike/wiki/Layout#layouts)
 * "num_rooms" : Array - see [layout#num_rooms](https://github.com/Greymerk/minecraft-roguelike/wiki/Layout#num-rooms)
 * "scatter" : Array - see [layout#scatter](https://github.com/Greymerk/minecraft-roguelike/wiki/Layout#scatter)
