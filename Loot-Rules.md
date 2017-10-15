@@ -1,12 +1,14 @@
-Loot rules are processed against chests assigned a matching Treasure type. The chest types are hard coded into the various bits of world generation built into the mod. This is mainly for thematic reasons. It wouldn't make much sense to find a food chest in a crypt for example.
+Loot rules specify a type of treasure chest and loot to put in it. The loot is reliably distributed throughout chests of the specified type throughout the entire dungeon.
 
 ## Loot Rule Structure
 
 * Object
   * "type" : String (Treasure Type)
-  * "loot" : Array (A list of Loot Items)
-  * "each" : Boolean (If true, then this rule will add 'quantity' loot to each chest of this type. otherwise the specified 'quantity' will be distributed among all the chests of the type specified)
-  * "level" : Integer (0-4 the dungeon level that this rule targets)
+  * "loot" : Array - [Loot Item](https://github.com/Greymerk/minecraft-roguelike/wiki/Loot-Items)
+  * "each" : Boolean - If true, then this rule will add 'quantity' loot to each chest of this type. otherwise the specified 'quantity' will be distributed among all the chests of the type specified
+  * "level" : 
+    * Integer - 0-4 the dungeon level that this rule targets
+    * Array - of levels
   * "quantity" : Integer (Number of items to add)
 
 ## Treasure Types
