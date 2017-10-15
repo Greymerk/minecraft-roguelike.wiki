@@ -1,5 +1,3 @@
-#Loot Rules
-
 Loot rules are processed against chests assigned a matching Treasure type. The chest types are hard coded into the various bits of world generation built into the mod. This is mainly for thematic reasons. It wouldn't make much sense to find a food chest in a crypt for example.
 
 ## Loot Rule Structure
@@ -30,23 +28,3 @@ The following explains what's included in these chest types by default
 * REWARD : Nothing by default. This is included in special reward rooms.
 * EMPTY : Nothing. This chest is excluded from rules that target all chests.
 
-## Weighted Loot
-
-### Single
-* Object: (A single item)
-  * "data": Object
-    * "name": String - Item/Block name
-    * "meta": int - Item damage/metadata
-    * "min": int - min stack size
-    * "max": int - max stack size
-    * "ench" : int - level of random enchants (same mechanism as enchanting table)
-    * "nbt": Object or String
-        * String - [NBT String](https://minecraft.gamepedia.com/Tutorials/Command_NBT_tags)
-        * Object - [NBT](https://github.com/Greymerk/minecraft-roguelike/wiki/NBT)
-  * "weight": int - numeric weight for randomization
-
-### Multiple
-* Object: (weighted list of loot)
-  * "data" : Array
-    * Object (Weighted Loot - Recursion)
-  * "weight" : int - numeric weight for randomization
