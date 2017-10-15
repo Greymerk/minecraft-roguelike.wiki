@@ -7,7 +7,7 @@
 * [Themes](https://github.com/Greymerk/minecraft-roguelike/wiki/Themes)
     * [BlockSets](https://github.com/Greymerk/minecraft-roguelike/wiki/BlockSets)
     * [Blocks](https://github.com/Greymerk/minecraft-roguelike/wiki/BlockFactory)
-* [Loot](https://github.com/Greymerk/minecraft-roguelike/wiki/Loot-Customisation)
+* [Loot](https://github.com/Greymerk/minecraft-roguelike/wiki/Loot-Rules)
     * [Items](https://github.com/Greymerk/minecraft-roguelike/wiki/Loot-Items)
 * Rooms
 * Segments
