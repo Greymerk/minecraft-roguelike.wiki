@@ -1,4 +1,4 @@
-
+Loot is the value of the ''data'' field in a Weighted Loot object. These values may be basic items, or various kinds of specialized loot providers. 
 
 ## Basic Loot item
 
@@ -20,17 +20,18 @@
   * Type: String - "mixture"
   * Name: String - Mixture name
 
-* VILE: Random effects
-* LAUDANUM: Regen, nausia, fatigue, weakness, slowness
-* TEQUILA: Strength, fatigue
-* MOONSHINE: Damage, blindness, resistance
-* ABSINTHE: Poison, night vision, jump
-* RAGE: Strength, blindness, wither
-* STOUT: Regen, resistance, saturation
-* STAMINA: Saturation, jump, resistance
-* NECTAR: resistance, health
-* COFFEE: Mining, run speed
-* AURA: glowing
+* Mixtures
+  * VILE: Random effects
+  * LAUDANUM: Regen, nausia, fatigue, weakness, slowness
+  * TEQUILA: Strength, fatigue
+  * MOONSHINE: Damage, blindness, resistance
+  * ABSINTHE: Poison, night vision, jump
+  * RAGE: Strength, blindness, wither
+  * STOUT: Regen, resistance, saturation
+  * STAMINA: Saturation, jump, resistance
+  * NECTAR: resistance, health
+  * COFFEE: Mining, run speed
+  * AURA: glowing
 
 ### Armour, Weapon, Tool
 
