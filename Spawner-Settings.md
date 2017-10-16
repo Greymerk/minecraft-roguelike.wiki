@@ -1,6 +1,4 @@
-#Spawner Settings
 
-The level settings are defined for each level in a dungeon. The idea behind these settings is to replace a vanilla spawner type with some other mob. For example, replace vanilla zombies with "Thaumcraft.BrainyZombie".
 
 # Structure
 
