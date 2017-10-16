@@ -8,8 +8,8 @@ If a base is not selected then your primary and secondary blocksets will be laye
 
 * Object (root)
   * "base" : String - Theme name
-  * "primary" : [BlockSet](https://github.com/Greymerk/minecraft-roguelike/wiki/BlockSets) Main structural walls
-  * "secondary" : [BlockSet](https://github.com/Greymerk/minecraft-roguelike/wiki/BlockSets) Decorative feature walls
+  * "primary" : [BlockSet](https://github.com/Greymerk/minecraft-roguelike/wiki/BlockSets) - Main structural walls
+  * "secondary" : [BlockSet](https://github.com/Greymerk/minecraft-roguelike/wiki/BlockSets) - Decorative feature walls
 
 ## Base Theme
 
