@@ -7,6 +7,7 @@ A spawner setting maps spawn potentials to a spawner type. Spawn potentials are 
 * Object
   * type : String - SpawnerType
   * potentials : Array - SpawnPotential
+  * weight : Integer - weighted random chance for this spawner replacement. (default: 1) 
 
 ## SpawnerType
 
