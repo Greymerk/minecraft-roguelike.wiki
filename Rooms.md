@@ -34,21 +34,17 @@ Rooms are spawned at corridor intersections, but also as secret rooms off of cor
 *  LAB - medium size room with brewing stand
 *  CORNER - tiny room with nothing
 *  MESS - medium size room with food chests and "tables"
-*  BTEAM - secret room with an emerald B 
+*  BTEAM - [bteam hideout](https://www.youtube.com/watch?v=Duz7WsdthSQ) by generikb
 *  OSSUARY - large room with skulls
 *  OBSIDIAN
-*  AVIDYA
-*  STORAGE
-*  ASHLEA
-*  FIREWORK
-*  BEDROOM
-*  REWARD
-*  LIBRARY
-*  PYRAMIDTOMB
-*  DARKHALL
-*  TREETHO
-*  LINKER
-*  LINKERTOP
-*  PYRAMIDSPAWNER
-*  PYRAMIDCORNER
-*  BLAZE
+*  AVIDYA - 
+*  STORAGE - medium sized room with supply chests
+*  FIREWORK - secret room with firework launchers
+*  BEDROOM - secret room with bed and starter chest
+*  REWARD - room with a reward chest in the middle
+*  LIBRARY - room with book shelves, desks, and light
+*  DARKHALL - large room with high ceiling
+*  PYRAMIDTOMB - room with quartz tomb in the middle
+*  PYRAMIDSPAWNER - small room with spawner and chest
+*  PYRAMIDCORNER - tiny empty room
+*  BLAZE - room with obsidian encased blaze spawner over lava pit
