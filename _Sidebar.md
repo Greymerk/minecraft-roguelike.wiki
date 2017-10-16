@@ -11,7 +11,7 @@
     * [Items](https://github.com/Greymerk/minecraft-roguelike/wiki/Loot-Items)
 * [Rooms](https://github.com/Greymerk/minecraft-roguelike/wiki/Rooms)
 * Segments
-* Spawners
+* [Spawners](https://github.com/Greymerk/minecraft-roguelike/wiki/Spawner-Settings)
 
 **[Config](https://github.com/Greymerk/minecraft-roguelike/wiki/Config-File)**
 
