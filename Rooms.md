@@ -36,8 +36,7 @@ Rooms are spawned at corridor intersections, but also as secret rooms off of cor
 *  MESS - medium size room with food chests and "tables"
 *  BTEAM - [bteam hideout](https://www.youtube.com/watch?v=Duz7WsdthSQ) by generikb
 *  OSSUARY - large room with skulls
-*  OBSIDIAN
-*  AVIDYA - 
+*  OBSIDIAN - large room with several chests and many spawners
 *  STORAGE - medium sized room with supply chests
 *  FIREWORK - secret room with firework launchers
 *  BEDROOM - secret room with bed and starter chest
