@@ -6,7 +6,7 @@ A spawner setting maps spawn potentials to a spawner type. Spawn potentials are 
 
 * Object
   * type : String - SpawnerType
-  * spawns : Array - SpawnPotential
+  * potentials : Array - SpawnPotential
 
 ## SpawnerType
 
