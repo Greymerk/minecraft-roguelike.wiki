@@ -34,6 +34,7 @@ Rooms are spawned at corridor intersections, but also as secret rooms off of cor
 *  LAB - medium size room with brewing stand
 *  CORNER - tiny room with nothing
 *  MESS - medium size room with food chests and "tables"
+*  AVIDIA - dojo by [AvidiaZEN](https://twitter.com/AvidyaZEN)
 *  BTEAM - [bteam hideout](https://www.youtube.com/watch?v=Duz7WsdthSQ) by [generikb](https://twitter.com/generikb)
 *  OSSUARY - large room with skulls
 *  OBSIDIAN - large room with several chests and many spawners
