@@ -8,6 +8,7 @@ A segment is a piece of world generation that occurs on corridor walls. Some seg
   * MOSSYARCH
   * NETHERARCH
 * Secret room entrances
+  * WALL
   * DOOR
 * Standard
   * FIREPLACE
@@ -37,5 +38,4 @@ A segment is a piece of world generation that occurs on corridor walls. Some seg
   * ARROW
   * SQUAREARCH
   * CELL
-  * WALL
   * PLANT
