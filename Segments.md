@@ -26,3 +26,16 @@ A segment is a piece of world generation that occurs on corridor walls. Some seg
   * SILVERFISH
   * SKULL
   * FLOWERS
+  * ANKH
+  * CAVE
+  * SEWER
+  * SEWERARCH
+  * SEWERDOOR
+  * SEWERDRAIN
+  * MINESHAFT
+  * LAMP
+  * ARROW
+  * SQUAREARCH
+  * CELL
+  * WALL
+  * PLANT
