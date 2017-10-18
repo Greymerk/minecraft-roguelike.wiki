@@ -40,3 +40,4 @@ The following explains what's included in these chest types by default
 * MUSIC : A record
 * REWARD : Nothing by default. This is included in special reward rooms.
 * EMPTY : Nothing. This chest is excluded from rules that target all chests.
+* BREWING : Brewing supplies
