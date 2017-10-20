@@ -8,6 +8,7 @@ As of 1.8.0 the json settings have been overhauled. This was done to simplify th
 # Settings Demo
 
 I've created a repository of demo settings to use as a reference:
+
 https://github.com/Greymerk/rd-settings
 
 This collection of settings will replicate the default dungeon.
