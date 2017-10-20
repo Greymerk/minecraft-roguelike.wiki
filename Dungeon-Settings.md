@@ -6,7 +6,7 @@ Settings files can be named whatever you like. I tend to either use .txt or .jso
 * "inherit" : Array - a list of other settings by name.
 * "criteria" : Object - see [Criteria](https://github.com/Greymerk/minecraft-roguelike/wiki/Criteria)
 * "exclusive" : Boolean - (default: false) - If selected, the dungeon will only use these settings
-* "overrides" (currently unimplemented)
+* "overrides" : Array see [Overrides](https://github.com/Greymerk/minecraft-roguelike/wiki/Overrides)
 * "tower" : Object - see [Tower](https://github.com/Greymerk/minecraft-roguelike/wiki/Tower-Settings)
 * "loot_rules" : Array - see [Loot](https://github.com/Greymerk/minecraft-roguelike/wiki/Loot-Customisation)
 * "loot_tables" : Array - see [Loot#tables](https://github.com/Greymerk/minecraft-roguelike/wiki/Loot-Rules#loot-table)
