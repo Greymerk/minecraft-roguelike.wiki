@@ -22,7 +22,7 @@ Loot rules specify a type of treasure chest and loot to put in it. The loot is r
 
 
 
-## Treasure Types
+## Treasure Chest Types
 
 The following explains what's included in these chest types by default
 
