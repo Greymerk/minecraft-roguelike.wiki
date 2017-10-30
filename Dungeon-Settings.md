@@ -18,4 +18,5 @@ Settings files can be named whatever you like. I tend to either use .txt or .jso
 * "themes" : Array - see [themes](https://github.com/Greymerk/minecraft-roguelike/wiki/Themes)
 * "segments" : Array - see segments
 * "spawners" : Array - see [spawners](https://github.com/Greymerk/minecraft-roguelike/wiki/Spawner-Settings)
+* "filters" : Array - see [filters](https://github.com/Greymerk/minecraft-roguelike/wiki/Filters)
 
