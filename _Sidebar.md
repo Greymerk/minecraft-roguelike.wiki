@@ -12,6 +12,7 @@
 * [Rooms](https://github.com/Greymerk/minecraft-roguelike/wiki/Rooms)
 * [Segments](https://github.com/Greymerk/minecraft-roguelike/wiki/Segments)
 * [Spawners](https://github.com/Greymerk/minecraft-roguelike/wiki/Spawner-Settings)
+* [Filters](https://github.com/Greymerk/minecraft-roguelike/wiki/Filters)
 
 **[Config](https://github.com/Greymerk/minecraft-roguelike/wiki/Config-File)**
 
