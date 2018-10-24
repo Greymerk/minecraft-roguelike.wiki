@@ -1,5 +1,6 @@
-Add customization files to config/roguelike_dungeons/settings/
-Settings files can be named whatever you like. I tend to either use .txt or .json as the file extension.
+Add customization files to _config/roguelike_dungeons/settings/_
+
+See examples [here](https://github.com/Greymerk/rd-settings). Settings files can be named whatever you like. I tend to either use .txt or .json as the file extension.
 
 ## Structure
 * "name" : String - required - "[domain:]path" if no domain is specified it is set to "default"
@@ -19,4 +20,3 @@ Settings files can be named whatever you like. I tend to either use .txt or .jso
 * "segments" : Array - see [segments](https://github.com/Greymerk/minecraft-roguelike/wiki/Segments)
 * "spawners" : Array - see [spawners](https://github.com/Greymerk/minecraft-roguelike/wiki/Spawner-Settings)
 * "filters" : Array - see [filters](https://github.com/Greymerk/minecraft-roguelike/wiki/Filters)
-
