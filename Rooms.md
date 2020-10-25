@@ -18,7 +18,7 @@ Rooms are spawned at corridor intersections, but also as secret rooms off of cor
 * **ASHLEA**
   * Not yet implemented. Should fail to generate.
 * **AVIDYA**
-  * dojo by [AvidiaZEN](https://twitter.com/AvidyaZEN)
+  * dojo by [AvidyaZEN](https://twitter.com/AvidyaZEN)
 * **BEDROOM**
   * secret room with bed and starter chest
   * chest: STARTER
