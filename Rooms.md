@@ -17,7 +17,7 @@ Rooms are spawned at corridor intersections, but also as secret rooms off of cor
 ## Room List
 * **ASHLEA**
   * Not yet implemented. Should fail to generate.
-* **AVIDIA**
+* **AVIDYA**
   * dojo by [AvidiaZEN](https://twitter.com/AvidyaZEN)
 * **BEDROOM**
   * secret room with bed and starter chest
@@ -117,6 +117,4 @@ Rooms are spawned at corridor intersections, but also as secret rooms off of cor
   * medium sized room with supply chests
   * chest: [BLOCKS, SUPPLIES]
 * **TREETHO**
-  * Unknown, but appears implemented.
-* **WOOD**
-  * Unknown, but appears implemented. Maybe a tree farm.
+  * very large room with planted birch saplings
