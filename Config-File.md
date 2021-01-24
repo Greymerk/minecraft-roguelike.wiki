@@ -37,6 +37,15 @@ The roguelike.cfg file is auto-generated the first time a chunk is loaded. it co
 
 
 ## Spawn Frequency Table
+You can loosely calculate these numbers using the following formula:  
+`# dungeons` = `# of chunks` / (9 * (`spawnFrequency`)^2)  
+
+for example,  
+With a `spawnFrequency` of 25  
+across 90,000 `chunks` (300 chunk square area), we get:  
+25 dungeons = 90,000 chunks / (9 * (25)^2)  
+
+### Simulation
 
 Based on a python simulation of how many dungeons would spawn in a 300 chunk square area (4800 blocks) given different values for frequency.
 
