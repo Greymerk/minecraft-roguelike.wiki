@@ -31,7 +31,9 @@ The roguelike.cfg file is auto-generated the first time a chunk is loaded. it co
 * rogueSpawners=true
   * enable modded control over spawners. Otherwise vanilla spawners (with vanilla custom metadata) are used.
 * spawnFrequency=10
-  * A roughly inverse logarithmic scale value. see table below
+  - A roughly inverse logarithmic scale value.
+  - Essentially 1 dungeon every (`spawnFrequency`*`spawnFrequency`) chunks.
+  - See [table below](https://github.com/Greymerk/minecraft-roguelike/wiki/Config-File#spawn-frequency-table)
 * upperLimit=100
   * Adjust the upper limit on dungeon surface spawning (the tower)
 
