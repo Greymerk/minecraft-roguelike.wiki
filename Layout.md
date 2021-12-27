@@ -16,6 +16,10 @@ Generators:
 
 * Array: (Integer) number of rooms to generate on each level
 
+## Range
+
+* Integer: (default 80)
+
 ## Scatter
 
 * Array: (Integer) minimum distance between rooms. Larger numbers result in longer hallways
